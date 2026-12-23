@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-l/SHxSfJE25B24C2nldfiaA0LDhH/bfeZF0fdIHoXqw='; style-src 'unsafe-inline'; connect-src https://accounts.spotify.com https://api.spotify.com; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-do67szIAhTULTO+/c59ZSJcDuKwY82bHf3C4sxRClqM='; style-src 'unsafe-inline'; connect-src https://accounts.spotify.com https://api.spotify.com; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Radio Knallerbse</title>
 <style>
 :root{color-scheme:light;--bg:#f5f4ec;--paper:#fffefa;--ink:#20352a;--sub:#65736a;--green:#294c3b;--sage:#dfe9d8;--line:#dce1d7;--gold:#e5b974;--pink:#c7afc7;--blue:#a7c7cf;--radius:23px}
@@ -69,7 +69,7 @@
 </details></section>
 <section class="section" id="previewSection" hidden><details open><summary>Die nächsten Titel</summary><ol id="preview" class="preview-list"></ol><p class="hint">Vorschau der zuletzt erzeugten Reihenfolge – keine Live-Warteschlange.</p></details></section>
 <footer><a href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer" class="spotify-credit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm5.5 17.3c-.2.4-.7.5-1.1.3-3-1.8-6.8-2.2-11.2-1.2-.5.1-.9-.2-1-.6-.1-.5.2-.9.6-1 4.8-1.1 9-.7 12.4 1.4.4.2.5.7.3 1.1zm1.5-3.2c-.3.5-.9.6-1.4.3-3.5-2.1-8.8-2.7-12.8-1.5-.5.2-1.1-.1-1.3-.7-.2-.5.1-1.1.7-1.3 4.6-1.4 10.4-.7 14.5 1.8.5.3.6.9.3 1.4zm.1-3.4C15 8.2 8.3 8 4.4 9.2c-.6.2-1.3-.2-1.5-.8-.2-.6.2-1.3.8-1.5 4.6-1.4 12-1.1 16.7 1.7.6.3.8 1.1.4 1.6-.3.6-1.1.8-1.7.5z"/></svg> Inhalte von Spotify</a>
-<span>Radio Knallerbse · v1.0</span><span>Private Playlist für persönlichen Gebrauch. Kein eigener Audiostream. Anmeldedaten und Einstellungen bleiben im Browser; Anfragen gehen direkt an Spotify.</span><button class="danger" id="reset">Abmelden &amp; lokale Daten löschen</button></footer>
+<span>Radio Knallerbse · v1.0.1</span><span>Private Playlist für persönlichen Gebrauch. Kein eigener Audiostream. Anmeldedaten und Einstellungen bleiben im Browser; Anfragen gehen direkt an Spotify.</span><button class="danger" id="reset">Abmelden &amp; lokale Daten löschen</button></footer>
 <div id="stickyStatus" class="status" role="status" aria-live="polite"></div>
 </main>
 <script>
@@ -194,11 +194,57 @@ function makeProgram(input,w,hours,avoid,repeat,first=null){
  }
  return{items:result,ms:total,totals,missing,repeated}
 }
-function verifyTarget(p){return p&&idIsValid(p.id)&&p.public===false&&p.description?.includes('Radio Knallerbse · automatisch erstellt')&&(!profile?.id||!p.owner?.id||p.owner.id===profile.id)}
-async function ensureTarget(){if(config.target){try{const p=await api('playlists/'+config.target+'?fields=id,name,description,public,owner');if(!verifyTarget(p))throw Error('Die gespeicherte Zielplaylist ist nicht mehr privat oder nicht eindeutig als Radio-Playlist erkennbar. Aus Sicherheitsgründen wird sie nicht verändert. Melde dich ab und richte das Radio neu ein.');return config.target}catch(e){if(e.status!==404)throw e;config.target=null;save()}}
+const RADIO_NAME='Radio Knallerbse – On Air';
+const RADIO_MARKER='Radio Knallerbse · automatisch erstellt';
+function ownsPlaylist(p){return !!(profile?.id&&p?.owner?.id&&p.owner.id===profile.id)}
+function isSourcePlaylist(id){return config.sources.some(s=>s.type==='playlist'&&s.id===id)}
+function hasRadioMarker(p){return typeof p?.description==='string'&&p.description.includes(RADIO_MARKER)}
+function hasRadioName(p){return typeof p?.name==='string'&&p.name.normalize('NFC').trim()===RADIO_NAME}
+function verifyTarget(p){return !!(p&&idIsValid(p.id)&&!isSourcePlaylist(p.id)&&p.public===false&&p.collaborative!==true&&ownsPlaylist(p)&&hasRadioMarker(p))}
+function targetError(reason){return Error('Radio-Playlist konnte nicht sicher aktualisiert werden: '+reason+' Deine Quellen und Einstellungen bleiben erhalten. Bitte schick mir diese Meldung; nicht abmelden oder lokale Daten löschen.')}
+async function getTargetMetadata(id){
+ const path='playlists/'+id;
+ // The Personal API may omit fields, and description/public can be null.
+ let p=await api(path+'?fields=id,name,description,public,owner(id),collaborative');
+ if(p?.id!==id||(!hasRadioName(p)&&!hasRadioMarker(p))||!p?.owner?.id||p.public==null){
+   const full=await api(path);
+   if(full?.id===id){
+     if(p?.owner?.id&&full.owner?.id&&p.owner.id!==full.owner.id)throw targetError('Spotify hat widersprüchliche Besitzerangaben geliefert.');
+     p={...p,...full,owner:full.owner?.id?full.owner:p?.owner,
+       public:p?.public===true||full.public===true?true:(typeof full.public==='boolean'?full.public:p?.public),
+       collaborative:p?.collaborative===true||full.collaborative===true};
+   }
+ }
+ return p;
+}
+async function ensureTarget(){
+ if(!profile?.id)throw targetError('Spotify hat keine eindeutige Konto-ID geliefert.');
+ if(config.target){
+   const id=config.target;
+   if(!idIsValid(id)||isSourcePlaylist(id))throw targetError('Die Ziel-ID ist ungültig oder gehört zu einer ausgewählten Musikquelle.');
+   try{
+     const p=await getTargetMetadata(id);
+     if(p?.id!==id)throw targetError('Spotify hat die Ziel-ID nicht bestätigt.');
+     if(!ownsPlaylist(p))throw targetError(p.owner?.id?'Die Playlist gehört einem anderen Spotify-Konto.':'Spotify hat keinen Besitzer zurückgegeben.');
+     if(p.public===true||p.collaborative===true)throw targetError('Die Playlist ist öffentlich oder gemeinschaftlich bearbeitbar. Bitte stelle „Radio Knallerbse – On Air“ in Spotify auf privat.');
+     // A known playlist ID from the app's own earlier creation is distinct from
+     // discovering an arbitrary playlist by name. A missing description is safe
+     // here only if this exact ID has the expected name and account owner.
+     if(!hasRadioMarker(p)&&!hasRadioName(p))throw targetError('Der gespeicherte Name und die Radio-Kennung passen nicht zur Zielplaylist.');
+     if(p.public!==false){
+       // An unknown visibility is not evidence that the playlist is private.
+       // Set it explicitly for this verified, dedicated personal target only.
+       await api('playlists/'+id,'PUT',{public:false});
+     }
+     return id;
+   }catch(e){if(e.status!==404)throw e;config.target=null;save()}
+ }
  const found=(await pages('me/playlists?limit=50',1000)).find(verifyTarget);
  if(found){config.target=found.id;save();return config.target}
- const p=await api('me/playlists','POST',{name:'Radio Knallerbse – On Air',description:'Radio Knallerbse · automatisch erstellt · persönliches Tagesprogramm',public:false});if(!idIsValid(p?.id))throw Error('Spotify konnte keine Radio-Playlist anlegen.');config.target=p.id;save();return p.id}
+ const p=await api('me/playlists','POST',{name:RADIO_NAME,description:RADIO_MARKER+' · persönliches Tagesprogramm',public:false});
+ if(!idIsValid(p?.id)||isSourcePlaylist(p.id))throw Error('Spotify konnte keine eindeutige Radio-Playlist anlegen.');
+ config.target=p.id;save();return p.id
+}
 async function getPlayer(){return api('me/player?additional_types=track,episode')}
 function isRadioPlaying(p,id){return !!(p?.is_playing&&p?.context?.uri==='spotify:playlist:'+id&&p.device?.id&&!p.device.is_restricted)}
 async function startOnDevice(id,device,position=0,progress=0){const query='?device_id='+encodeURIComponent(device);let warn='';try{await api('me/player/shuffle'+query+'&state=false','PUT');await api('me/player/repeat'+query+'&state=off','PUT')}catch(e){warn='Shuffle/Repeat konnten nicht ausgeschaltet werden. Bitte in Spotify kontrollieren.'}await api('me/player/play'+query,'PUT',{context_uri:'spotify:playlist:'+id,offset:{position},position_ms:Math.max(0,Math.floor(progress))});return warn}
