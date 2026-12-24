@@ -3,21 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f5f4ec">
+<meta name="theme-color" content="#F1ECE6">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-do67szIAhTULTO+/c59ZSJcDuKwY82bHf3C4sxRClqM='; style-src 'unsafe-inline'; connect-src https://accounts.spotify.com https://api.spotify.com; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Bhk6qZ1DnWoqoW2qAnDRvEMuJIHK2uItVRFS0s1+j2c='; style-src 'unsafe-inline'; connect-src https://accounts.spotify.com https://api.spotify.com; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Radio Knallerbse</title>
 <style>
 :root{color-scheme:light;--bg:#f5f4ec;--paper:#fffefa;--ink:#20352a;--sub:#65736a;--green:#294c3b;--sage:#dfe9d8;--line:#dce1d7;--gold:#e5b974;--pink:#c7afc7;--blue:#a7c7cf;--radius:23px}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer;color:inherit}button:disabled,select:disabled,input:disabled{opacity:.5;cursor:default}a{color:inherit;text-decoration:underline;text-underline-offset:3px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #aa7c38;outline-offset:3px}h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,8vw,52px);font-weight:760;letter-spacing:-.055em;line-height:1.04}h2{font-size:23px;letter-spacing:-.035em;line-height:1.2}h3{font-size:16px}small,.muted{color:var(--sub);font-size:13px}main{width:min(100%,680px);margin:auto;padding:20px 17px calc(38px + env(safe-area-inset-bottom))}header{display:flex;align-items:center;justify-content:space-between;margin:0 0 18px}.wordmark{display:flex;gap:9px;align-items:center;font-size:13px;font-weight:720;letter-spacing:.04em}.mark{display:flex;align-items:center;justify-content:center;height:34px;width:34px;border-radius:11px;background:var(--green);color:white;font-size:22px}.pill{border:1px solid var(--line);border-radius:100px;padding:8px 13px;background:var(--paper);min-height:40px;font-size:13px;font-weight:650}.hero{background:var(--green);color:#f7f5e9;border-radius:28px;padding:27px 22px 24px;position:relative;overflow:hidden;isolation:isolate}.hero:after,.hero:before{content:"";position:absolute;z-index:-1;border:1px solid #a6c5a75e;border-radius:50%;width:210px;height:210px;right:-89px;top:-42px}.hero:before{width:260px;height:260px;right:-115px;top:-67px;box-shadow:0 0 0 24px #a6c5a71a,0 0 0 48px #a6c5a710}.hero p{margin:12px 0 0;color:#d9e7d5;font-size:14px}.hero-status{display:flex;align-items:center;gap:8px;font-size:12px;margin:0 0 18px;color:#dbe7db;font-weight:650}.dot{width:8px;height:8px;background:#d7ad72;border-radius:50%;display:inline-block}.dot.yes{background:#a9e3a8}.section{margin-top:17px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:19px}.section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}.section-title p{margin-top:4px}.primary,.secondary{width:100%;min-height:52px;padding:12px 16px;border-radius:15px;font-weight:700;border:1px solid transparent;display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;text-decoration:none}.primary{color:white;background:var(--green)}.primary:hover{background:#365b45}.secondary{background:transparent;border-color:var(--line)}.secondary:hover{background:var(--sage)}.action-group{display:grid;gap:8px;margin-top:18px}.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.mode{padding:14px 12px;border:1px solid var(--line);border-radius:16px;text-align:left;background:#f8f8f1;min-height:90px;display:grid;align-content:space-between;gap:5px}.mode .symbol{font-size:22px;line-height:1.1}.mode strong{font-size:15px}.mode small{font-size:11px}.mode.active{background:var(--sage);border-color:#76967c;box-shadow:inset 0 0 0 1px #76967c}.mode.active strong:after{content:" ✓";font-size:12px}.toggle-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);min-height:56px}.toggle-row:last-child{border-bottom:0}.toggle-row label{flex:1;cursor:pointer;font-weight:620}.toggle-row small{display:block;font-weight:400}.switch{appearance:none;flex:none;width:48px;height:28px;border:0;border-radius:30px;background:#c8cec5;position:relative;cursor:pointer;transition:background .15s}.switch:after{content:"";width:22px;height:22px;position:absolute;top:3px;left:3px;background:white;border-radius:50%;box-shadow:0 1px 5px #0002;transition:transform .15s}.switch:checked{background:#477653}.switch:checked:after{transform:translateX(20px)}.mix{margin-top:16px}.mixbar{display:flex;overflow:hidden;background:#e6e9e1;height:10px;border-radius:999px;margin:8px 0 13px;gap:2px}.mixbar span{min-width:0}.mix-legend{display:grid;grid-template-columns:1fr 1fr;gap:7px 12px;font-size:12px;color:var(--sub)}.mix-legend span{display:flex;align-items:center;gap:5px}.swatch{flex:none;width:9px;height:9px;border-radius:3px}.mix-legend b{margin-left:auto;color:var(--ink)}.status{margin-top:14px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:#f4f7ef;font-size:13px;white-space:pre-line;overflow-wrap:anywhere}.status.error{background:#fff0e7;border-color:#e4b7a3;color:#763621}.status.warning{background:#fff7e6;border-color:#dfc795;color:#694b1e}.status[hidden],[hidden]{display:none!important}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:15px 0 2px}.stat{background:#f2f4ed;border-radius:13px;padding:12px 8px;text-align:center}.stat b{display:block;font-size:21px;letter-spacing:-.06em}.stat small{font-size:11px}.subhead{margin:15px 0 7px;font-size:14px;font-weight:700}.source-list{max-height:300px;overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:12px;margin:8px 0}.source-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px;border-bottom:1px solid var(--line);min-height:52px}.source-row:last-child{border-bottom:0}.source-row a{font-size:14px;font-weight:600;overflow-wrap:anywhere;flex:1}.source-row select{max-width:145px;font-size:12px;min-height:38px}.source-row input{width:20px;height:20px;accent-color:var(--green)}.field{display:grid;gap:5px;margin:12px 0}.field label{font-size:13px;font-weight:650}.field input,.field select,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;color:var(--ink);background:#fff;font-size:16px;min-height:44px}.inline{display:flex;gap:7px;align-items:center}.inline>*{min-width:0}.inline input{flex:1}.inline button{flex:none;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--sage);min-height:44px;font-weight:650;font-size:14px}.inline select{flex:1}.range{display:grid;grid-template-columns:1fr auto;gap:6px;align-items:center;padding:9px 0}.range input{grid-column:1/-1;width:100%;accent-color:var(--green)}details summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-weight:700;font-size:18px;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:"+";font-size:23px;color:var(--sub)}details[open] summary:after{content:"−"}details[open] summary{margin-bottom:13px}.source-summary{font-size:13px;color:var(--sub);margin-top:8px}.list-filters{display:flex;gap:8px;margin-top:10px}.list-filters input{min-width:0;width:100%;font-size:16px;border-radius:12px;border:1px solid var(--line);padding:10px}.preview-list{list-style:none;padding:0;margin:6px 0}.preview-list li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}.preview-list li:last-child{border-bottom:0}.preview-list a{flex:1;min-width:0;overflow-wrap:anywhere}.preview-list .mini{font-size:11px;color:var(--sub);white-space:nowrap}footer{text-align:center;color:var(--sub);font-size:12px;margin:22px 0 0;display:grid;justify-items:center;gap:7px}.spotify-credit{display:flex;align-items:center;gap:6px;font-weight:700;text-decoration:none}.spotify-credit svg{width:21px;height:21px}.danger{border:none;background:none;text-decoration:underline;color:#805644;min-height:44px;font-size:13px}.divider{height:1px;background:var(--line);margin:15px 0}.hint{margin-top:9px;font-size:12px;color:var(--sub)}.topline{font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:8px}.badge{background:var(--sage);padding:4px 8px;border-radius:99px;font-size:11px;font-weight:650}.busy{opacity:.72}.empty{padding:11px;color:var(--sub);font-size:13px}.connected-name{max-width:145px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}.icon-inline{font-size:18px;line-height:1}#stickyStatus{position:sticky;bottom:calc(10px + env(safe-area-inset-bottom));z-index:3;box-shadow:0 5px 25px #213c2525;display:none}#stickyStatus.show{display:block}@media(min-width:520px){main{padding:30px 24px}.hero{padding:35px}.section{padding:23px}.mode{min-height:98px}.modes{grid-template-columns:repeat(4,1fr)}.mix-legend{grid-template-columns:1fr 1fr 1fr}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* v1.1 • Muted Copenhagen / Vinyl Club */
+:root{color-scheme:light;--bg:#F1ECE6;--paper:#FCFAF6;--ink:#504640;--sub:#70665F;--green:#855E54;--sage:#EDE2DC;--line:#DED5CD;--accent:#AD8073;--accent-text:#fff;--hero:#855E54;--hero-ink:#FFF8EE;--hero-sub:#F4E4D9;--hero-ring:#D7B5A5;--soft:#F5F0EA;--field:#FFFDF9;--switch-off:#C9BFB6;--success:#E7EEE5;--success-ink:#345341;--success-border:#B8CDBA;--warning:#F7F1E1;--warning-ink:#735D38;--warning-border:#DECDA5;--error:#F5E5DF;--error-ink:#823F34;--error-border:#DFB2A6;--focus:#855E54;--track:#E6DED6;--shadow:0 10px 24px #5546380A;--mix-music:#AD8073;--mix-kids:#CFBB96;--mix-podcast:#BBA7B5;--mix-discovery:#A4B1A1;--mix-albums:#879DA8;--radius:23px}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#20201F;--paper:#30302D;--ink:#F1E9DD;--sub:#C3BAAD;--green:#D88D6D;--sage:#463B34;--line:#4D4A45;--accent:#D88D6D;--accent-text:#20201F;--hero:#39322E;--hero-ink:#F1E9DD;--hero-sub:#DBBEAA;--hero-ring:#D88D6D;--soft:#383733;--field:#292926;--switch-off:#66625C;--success:#2E4037;--success-ink:#B8D7B5;--success-border:#536D55;--warning:#443B2B;--warning-ink:#F0D8A5;--warning-border:#71603E;--error:#492E2C;--error-ink:#F4BFB0;--error-border:#84564B;--focus:#E7C77E;--track:#45433F;--shadow:0 10px 24px #00000014;--mix-music:#D88D6D;--mix-kids:#E7C77E;--mix-podcast:#AEB5D0;--mix-discovery:#A0B390;--mix-albums:#A88D9D}
+*{-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--ink)}main{max-width:680px;padding:calc(16px + env(safe-area-inset-top)) 16px calc(30px + env(safe-area-inset-bottom))}
+header{margin-bottom:14px;gap:8px}.wordmark{font-size:11px;letter-spacing:.10em;white-space:nowrap}.mark{background:var(--green);color:var(--accent-text);border-radius:11px;width:33px;height:33px}.header-actions{display:flex;align-items:center;gap:6px}.pill{min-height:40px;padding:8px 11px}.theme-shortcut{width:42px;padding:8px;font-size:19px}
+.hero{background:var(--hero);color:var(--hero-ink);padding:26px 23px 24px;min-height:160px;border-radius:26px}.hero h1{font-size:clamp(34px,8.5vw,51px);font-weight:770;letter-spacing:-.055em;max-width:80%;line-height:1.04}.hero p,.hero-status{color:var(--hero-sub)}.hero-status{margin:0 0 15px}.hero p{margin-top:12px;font-size:13px;font-weight:500}.hero:after,.hero:before{border-color:color-mix(in srgb,var(--hero-ring) 48%,transparent)}.hero:before{box-shadow:0 0 0 24px color-mix(in srgb,var(--hero-ring) 12%,transparent),0 0 0 48px color-mix(in srgb,var(--hero-ring) 8%,transparent)}.dot.yes{background:#BBD0A8}
+.tabs{position:sticky;top:calc(6px + env(safe-area-inset-top));z-index:5;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:12px 0 4px;padding:5px;border:1px solid var(--line);border-radius:17px;background:var(--paper);box-shadow:var(--shadow)}.tab{border:0;border-radius:12px;background:transparent;color:var(--sub);padding:10px 3px;min-height:49px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;font-weight:690}.tab span{font-size:17px;line-height:1}.tab.active{background:var(--sage);color:var(--ink)}.tab.active span{color:var(--green)}
+.section{margin-top:14px;background:var(--paper);border-color:var(--line);box-shadow:var(--shadow);padding:18px}.section-title{align-items:flex-start}.section-title h2,h2{font-size:22px;letter-spacing:-.035em}.badge{background:var(--sage);color:var(--ink);font-weight:650;white-space:nowrap}.primary{background:var(--green);color:var(--accent-text);min-height:54px}.primary:hover{background:var(--green);filter:brightness(.94)}.secondary{background:var(--paper);border-color:var(--line);color:var(--ink)}.secondary:hover{background:var(--sage)}
+.mode{background:var(--soft);border-color:var(--line);min-height:79px;padding:11px 12px}.mode.active{background:var(--sage);border-color:var(--accent);box-shadow:inset 0 0 0 .5px var(--accent)}.mode .symbol{color:var(--green);font-size:20px}.mode strong{font-size:14px}.mode small{font-size:11px}.toggle-row{border-color:var(--line)}.switch{background:var(--switch-off)}.switch:checked{background:var(--green)}.switch:after{background:#FFF9F0}.mixbar{background:var(--track);height:12px}.mix-legend{font-size:12px}.mix-legend span{gap:5px}.stat{background:var(--soft)}.stat b{font-size:clamp(17px,5vw,23px)}
+.status{background:var(--soft);color:var(--ink);border-color:var(--line)}.status.success{background:var(--success);border-color:var(--success-border);color:var(--success-ink);font-weight:650}.status.error{background:var(--error);border-color:var(--error-border);color:var(--error-ink)}.status.warning{background:var(--warning);border-color:var(--warning-border);color:var(--warning-ink)}.warnings{margin-top:11px;background:var(--warning);color:var(--warning-ink);border:1px solid var(--warning-border);border-radius:13px;padding:11px 13px}.warnings summary{font-size:13px;gap:6px;color:inherit}.warnings summary:after{color:inherit}.warnings ul{font-size:13px;margin:0;padding-left:17px}.warnings li+li{margin-top:5px}.actual-mix{margin-top:15px;padding-top:15px;border-top:1px solid var(--line)}
+.field input,.field select,select,.list-filters input{background:var(--field);color:var(--ink);border-color:var(--line)}.inline button{background:var(--sage);border-color:var(--line)}input::placeholder{color:var(--sub);opacity:.85}input[type=range],input[type=checkbox]{accent-color:var(--green)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--focus);outline-offset:3px}.danger{color:var(--error-ink)}
+.source-groups{display:grid;gap:9px;margin:15px 0}.source-group{border:1px solid var(--line);border-radius:15px;background:var(--paper);overflow:hidden}.source-group[open] .group-summary{border-bottom:1px solid var(--line)}.group-summary{font-size:15px!important;display:flex!important;align-items:center;gap:10px;padding:11px 13px;margin:0!important;min-height:55px;cursor:pointer}.group-summary:after{font-size:19px}.group-dot{width:11px;height:11px;flex-shrink:0;border-radius:4px}.group-copy{flex:1}.group-copy b{display:block;font-size:15px}.group-copy small{display:block;font-size:11px;font-weight:400}.group-content{padding:9px 12px 12px}.group-content .source-row{padding:11px 0}.source-row a{text-decoration:none;line-height:1.3}.source-row a:hover{text-decoration:underline}.source-row input[type=checkbox]{width:21px;height:21px;flex-shrink:0}.source-row select{max-width:155px}.source-name{flex:1;min-width:0}.source-name small{display:block;font-size:11px;font-weight:400;margin-top:3px}.tiny-btn{min-height:39px;padding:7px 10px;border:1px solid var(--line);border-radius:10px;background:var(--soft);font-size:12px;font-weight:680;flex-shrink:0}.tiny-btn:hover{background:var(--sage)}.add-source{margin-top:8px;min-height:42px;font-size:13px}.source-row .remove{font-size:19px;min-width:36px;color:var(--sub);padding:3px 8px}.source-list{max-height:350px}.source-list .source-row a{font-size:14px}.picker{border-top:1px solid var(--line);margin-top:18px;padding-top:18px}.picker-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}.picker h3{font-size:18px}.picker-filters{display:grid;grid-template-columns:1fr 1fr;gap:7px}.picker-filters select{font-size:14px}.list-filters input{min-height:46px}.section-title .subtle{padding:0 4px}.pod-row{padding:11px 0;border-bottom:1px solid var(--line)}.pod-row:last-of-type{border-bottom:none}.pod-head{display:flex;gap:8px;align-items:center}.pod-head a{font-size:14px;font-weight:680;text-decoration:none;overflow-wrap:anywhere;flex:1}.pod-head .switch{width:42px;height:25px}.pod-head .switch:after{width:19px;height:19px}.pod-head .switch:checked:after{transform:translateX(17px)}.pod-row.paused{background:var(--soft);border-radius:9px;padding:10px}.pod-policy{margin-top:8px}.pod-policy select{font-size:14px;min-height:40px}.pod-policy .field{margin:7px 0}.checkline{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--sub);min-height:36px}.checkline input{width:18px;height:18px;flex-shrink:0}.paused-label{font-size:11px;color:var(--sub);font-weight:600}.source-help{margin-top:10px}
+.theme-choices{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:13px 0}.theme-preview{border:1px solid var(--line);border-radius:15px;padding:9px;background:var(--soft);text-align:left}.theme-preview.selected{outline:2px solid var(--accent);outline-offset:0}.theme-preview b{font-size:13px;display:block;margin-top:6px}.sample{border-radius:10px;padding:12px;height:79px;display:flex;flex-direction:column;justify-content:space-between}.sample strong{font-size:14px}.sample-colors{display:flex;gap:3px;height:9px}.sample-colors i{flex:1;border-radius:4px}.sys-theme{font-size:13px}.page-title{margin:18px 0 0;padding:0 2px}.page-title p{margin-top:4px}.preview-list a{text-decoration:none}
+#stickyStatus{bottom:calc(10px + env(safe-area-inset-bottom));box-shadow:var(--shadow);z-index:9}
+@media(min-width:520px){main{padding:28px 24px}.hero{padding:30px}.section{padding:22px}.tab{font-size:14px}}
+@media(max-width:360px){main{padding-left:12px;padding-right:12px}.section{padding:14px}.tab{font-size:12px}.tab span{font-size:15px}.pill{font-size:12px}.wordmark{letter-spacing:.06em}.mix-legend{font-size:11px}.theme-shortcut{width:36px}}
+.source-row a,.source-row .source-name{flex:1;min-width:0}.source-row select{max-width:min(145px,43%);min-width:0}.pod-settings>summary{cursor:pointer;color:var(--sub);font-size:13px;font-weight:650;padding:8px 0 2px}.pod-settings[open]>summary{color:var(--ink)}.picker-filters select{min-width:0}
 </style>
 </head>
 <body>
 <main>
-<header><div class="wordmark"><span class="mark" aria-hidden="true">◉</span> KNALLERBSE FM</div><button id="account" class="pill">Verbinden</button></header>
+<header><div class="wordmark"><span class="mark" aria-hidden="true">◉</span> KNALLERBSE FM</div><div class="header-actions"><button id="themeShortcut" class="pill theme-shortcut" aria-label="Farbmodus wechseln" title="Farbmodus wechseln">☾</button><button id="account" class="pill">Verbinden</button></div></header>
 <section class="hero"><div class="hero-status"><span id="connectionDot" class="dot"></span><span id="connectionText">Noch nicht mit Spotify verbunden</span></div><h1>Radio<br>Knallerbse.</h1><p>Good music. Little ears. Big days.</p></section>
+<nav class="tabs" aria-label="Navigation">
+<button class="tab active" data-tab="radio" aria-current="page"><span aria-hidden="true">◉</span> Radio</button>
+<button class="tab" data-tab="sources" aria-current="false"><span aria-hidden="true">♫</span> Quellen</button>
+<button class="tab" data-tab="settings" aria-current="false"><span aria-hidden="true">⚙</span> Einstellungen</button>
+</nav>
+<div id="radioPage">
 <section class="section" id="welcome"><h2>Dein Radio, dein Mix.</h2><p class="muted" style="margin-top:8px">Verbinde Spotify, wähle deine Lieblingsmusik, Kinderlieder und Podcasts. Dein Radio erstellt daraus eine private Playlist.</p><div class="action-group"><button class="primary" id="connect">Mit Spotify verbinden ↗</button></div><p class="hint">Nur auf diesem Gerät. Kein Passwort oder Client Secret nötig.</p></section>
 <section class="section" id="radio">
 <div class="section-title"><div><h2>Welches Programm?</h2><p class="muted" id="modeHint">Wähle einen Modus oder passe ihn an.</p></div><span class="badge" id="modeBadge">Family Radio</span></div>
@@ -38,38 +63,58 @@
 <p class="hint" id="liveHint">Nach dem ersten Programm aktualisieren die Modi und Schalter automatisch die Radio-Playlist.</p>
 <div id="status" class="status" role="status" aria-live="polite" hidden></div>
 <div class="stats" id="stats" hidden><div class="stat"><b id="actualTime">–</b><small>Spielzeit</small></div><div class="stat"><b id="actualSongs">–</b><small>Songs</small></div><div class="stat"><b id="actualPods">–</b><small>Folgen</small></div></div>
+<div class="actual-mix" id="actualMix" hidden><div class="topline"><b>Tatsächlicher Mix</b><span class="muted">nach Spielzeit</span></div><div class="mixbar" id="actualBar" aria-hidden="true"></div><div class="mix-legend" id="actualLegend"></div></div>
 <p class="hint" id="lastUpdate" hidden></p>
+<details class="warnings" id="programWarnings" hidden><summary id="warningSummary">Hinweise</summary><ul id="warningList"></ul></details>
 </section>
+<section class="section" id="previewSection" hidden><details open><summary>Die nächsten Titel</summary><ol id="preview" class="preview-list"></ol><p class="hint">Vorschau der zuletzt erzeugten Reihenfolge – keine Live-Warteschlange.</p></details></section></div>
+<div id="sourcesPage" hidden>
 <section class="section" id="sourcesSection">
-<details id="sources"><summary>Meine Quellen</summary><p class="muted">Ordne deine Playlists einem Musikpool zu. Markiere Alben und Podcasts, die ins Radio dürfen.</p>
-<div class="action-group"><button class="secondary" id="load">↻ Spotify-Bibliothek laden</button></div>
-<div class="list-filters"><input id="filter" type="search" placeholder="Quellen filtern" aria-label="Quellen filtern"></div>
-<div id="libraryLists">
-<h3 class="subhead">Musik-Playlists</h3><div class="source-list" id="playlistList"><div class="empty">Noch keine Quellen geladen.</div></div>
+<div class="section-title"><div><h2>Meine Quellen</h2><p class="muted" id="sourceSummary">Noch keine Quellen gewählt</p></div><button id="openPicker" class="tiny-btn">＋ Hinzufügen</button></div>
+<p class="muted">Hier siehst du nur die Quellen, aus denen dein Radio tatsächlich schöpft.</p>
+<div id="sourceGroups" class="source-groups"></div>
 <div class="toggle-row"><label for="liked">Lieblingssongs <small>Deine mit ♥ gespeicherten Titel</small></label><input id="liked" class="switch" type="checkbox" role="switch"></div>
 <div class="toggle-row"><label for="topTracks">Top-Songs <small>Aus den letzten Monaten</small></label><input id="topTracks" class="switch" type="checkbox" role="switch"></div>
-<h3 class="subhead">Lieblingsalben</h3><div class="source-list" id="albumList"><div class="empty">Noch keine Quellen geladen.</div></div>
-<h3 class="subhead">Podcasts</h3><div class="source-list" id="showList"><div class="empty">Noch keine Quellen geladen.</div></div>
+<div class="picker" id="sources" hidden>
+<div class="picker-heading"><h3>Quellen hinzufügen</h3><button class="tiny-btn" id="closePicker">Fertig ✓</button></div>
+<div class="picker-filters"><select id="pickerType" aria-label="Quellentyp"><option value="playlist">Playlists</option><option value="album">Alben</option><option value="show">Podcasts</option></select><select id="ownerFilter" aria-label="Playlist-Filter"><option value="own">Meine Playlists</option><option value="all">Alle Playlists</option></select></div>
+<div class="field" id="playlistCategoryRow"><label for="playlistCategory">Hinzufügen zu</label><select id="playlistCategory"><option value="music">Lieblingsmusik</option><option value="kids">Kinderlieder</option><option value="discovery">Discovery</option></select></div>
+<div class="list-filters"><input id="filter" type="search" placeholder="Quellen suchen" aria-label="Quellen filtern"></div>
+<div class="action-group"><button class="secondary" id="load">↻ Spotify-Bibliothek laden</button></div>
+<div id="libraryLists">
+<div class="source-list" id="playlistList"><div class="empty">Noch keine Quellen geladen.</div></div>
+<div class="source-list" id="albumList" hidden><div class="empty">Noch keine Quellen geladen.</div></div>
+<div class="source-list" id="showList" hidden><div class="empty">Noch keine Quellen geladen.</div></div>
 </div>
 <div class="divider"></div>
-<h3>Spotify-Link hinzufügen</h3><p class="muted">Auch Playlists, Alben und ganze Podcasts, die du nicht gespeichert hast.</p>
-<div class="field"><label for="sourceUrl">Link oder Spotify-URI</label><input type="text" inputmode="url" autocomplete="off" id="sourceUrl" placeholder="https://open.spotify.com/…"></div><div class="inline"><select id="linkCategory" aria-label="Musikpool"><option value="music">Lieblingsmusik</option><option value="kids">Kinderlieder</option><option value="discovery">Discovery</option></select><button id="addLink">Hinzufügen</button></div>
-<p class="hint">Spotify-eigene redaktionelle Playlists sind ggf. gesperrt. Nutze dann eine eigene Kopie. Für zuverlässiges Ausschalten von Kinderliedern sammle sie im Kids-Pool.</p>
-</details><p class="source-summary" id="sourceSummary">Noch keine Quellen gewählt</p>
+<h3>Spotify-Link hinzufügen</h3><div class="field"><label for="sourceUrl">Playlist, Album oder Podcast</label><input type="text" inputmode="url" autocomplete="off" id="sourceUrl" placeholder="https://open.spotify.com/…"></div><div class="inline"><select id="linkCategory" aria-label="Musikpool"><option value="music">Lieblingsmusik</option><option value="kids">Kinderlieder</option><option value="discovery">Discovery</option></select><button id="addLink">Hinzufügen</button></div>
+<p class="hint">Spotify-Ordner sind in der API nicht verfügbar. Fremde Nutzer-Playlists können über „Alle Playlists“ oder per Link hinzugefügt werden; Spotify-eigene redaktionelle Playlists sind ggf. gesperrt.</p>
+</div>
+<p class="hint">Sammle alle Kinderlieder im Kids-Pool, damit sie sich zuverlässig ausschalten lassen. Änderungen fließen beim nächsten Programm ein.</p>
+<div class="status" id="sourceStatus" role="status" aria-live="polite" hidden></div>
 </section>
-<section class="section"><details id="settings"><summary>Programmeinstellungen</summary>
+</div>
+<div id="settingsPage" hidden>
+<section class="section"><h2>Design</h2><p class="muted" style="margin-top:5px">Dein Radio, dein Look.</p>
+<div class="theme-choices">
+<button class="theme-preview" id="lightTheme" aria-pressed="false"><span class="sample" style="background:#F1ECE6;color:#504640"><strong>Radio Knallerbse.</strong><span class="sample-colors"><i style="background:#AD8073"></i><i style="background:#CFBB96"></i><i style="background:#BBA7B5"></i><i style="background:#A4B1A1"></i></span></span><b>Muted Copenhagen</b><small>Hell</small></button>
+<button class="theme-preview" id="darkTheme" aria-pressed="false"><span class="sample" style="background:#20201F;color:#F1E9DD"><strong>Radio Knallerbse.</strong><span class="sample-colors"><i style="background:#D88D6D"></i><i style="background:#E7C77E"></i><i style="background:#AEB5D0"></i><i style="background:#A0B390"></i></span></span><b>Vinyl Club</b><small>Dunkel</small></button>
+</div>
+<div class="toggle-row"><label for="autoTheme">Systemeinstellung übernehmen</label><input id="autoTheme" class="switch" type="checkbox" role="switch"></div>
+</section>
+<section class="section" id="settings"><h2>Programmeinstellungen</h2>
 <div class="field"><label for="hours">Programmlänge</label><select id="hours"><option value="4">4 Stunden</option><option value="6">6 Stunden</option><option value="8">8 Stunden</option><option value="10">10 Stunden</option><option value="12" selected>12 Stunden</option><option value="16">16 Stunden</option></select></div>
 <p class="muted">Anteile nach Spielzeit. Deaktivierte Kategorien werden automatisch herausgerechnet. Ganze Alben und lange Folgen können den Mix verschieben.</p><div id="weights"></div>
-<div class="toggle-row"><label for="newPods">Nur neuere Podcastfolgen <small>Maximal 30 Tage alt</small></label><input id="newPods" type="checkbox" class="switch" role="switch"></div>
-<div class="toggle-row"><label for="skipPlayed">Gehörte Folgen überspringen <small>Wenn Spotify den Hörstatus liefert</small></label><input id="skipPlayed" type="checkbox" class="switch" role="switch" checked></div>
+<div class="toggle-row"><label for="newPods">Standard für neue Podcasts: Aktuelles <small>Maximal 30 Tage alt; individuell änderbar</small></label><input id="newPods" type="checkbox" class="switch" role="switch"></div>
+<div class="toggle-row"><label for="skipPlayed">Standard für neue Podcasts: Gehörte überspringen <small>Individuell änderbar, sofern Spotify Hörstatus liefert</small></label><input id="skipPlayed" type="checkbox" class="switch" role="switch" checked></div>
 <div class="toggle-row"><label for="noRepeat">Wiederholungen reduzieren <small>Bevorzugt Songs außerhalb der letzten Programme und des Spotify-Verlaufs</small></label><input id="noRepeat" type="checkbox" class="switch" role="switch" checked></div>
 <div class="toggle-row"><label for="repeatShort">Songs bei kleinem Pool wiederholen <small>Nur wenn sonst nicht genug Material da ist</small></label><input id="repeatShort" type="checkbox" class="switch" role="switch" checked></div>
 <div class="toggle-row"><label for="liveUpdate">Laufendes Radio umstellen <small>Bei Moduswechsel versucht die App, nur dieses Radio auf dem aktiven Gerät neu zu starten</small></label><input id="liveUpdate" type="checkbox" class="switch" role="switch" checked></div>
 <p class="hint">Die Playlist ändert sich erst bei „Neues Tagesprogramm“ oder einem Moduswechsel. Dein Spotify-Shuffle sollte aus sein, damit die Mischung stimmt.</p>
-</details></section>
-<section class="section" id="previewSection" hidden><details open><summary>Die nächsten Titel</summary><ol id="preview" class="preview-list"></ol><p class="hint">Vorschau der zuletzt erzeugten Reihenfolge – keine Live-Warteschlange.</p></details></section>
+</section>
+</div>
 <footer><a href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer" class="spotify-credit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm5.5 17.3c-.2.4-.7.5-1.1.3-3-1.8-6.8-2.2-11.2-1.2-.5.1-.9-.2-1-.6-.1-.5.2-.9.6-1 4.8-1.1 9-.7 12.4 1.4.4.2.5.7.3 1.1zm1.5-3.2c-.3.5-.9.6-1.4.3-3.5-2.1-8.8-2.7-12.8-1.5-.5.2-1.1-.1-1.3-.7-.2-.5.1-1.1.7-1.3 4.6-1.4 10.4-.7 14.5 1.8.5.3.6.9.3 1.4zm.1-3.4C15 8.2 8.3 8 4.4 9.2c-.6.2-1.3-.2-1.5-.8-.2-.6.2-1.3.8-1.5 4.6-1.4 12-1.1 16.7 1.7.6.3.8 1.1.4 1.6-.3.6-1.1.8-1.7.5z"/></svg> Inhalte von Spotify</a>
-<span>Radio Knallerbse · v1.0.1</span><span>Private Playlist für persönlichen Gebrauch. Kein eigener Audiostream. Anmeldedaten und Einstellungen bleiben im Browser; Anfragen gehen direkt an Spotify.</span><button class="danger" id="reset">Abmelden &amp; lokale Daten löschen</button></footer>
+<span>Radio Knallerbse · v1.1</span><span>Private Playlist für persönlichen Gebrauch. Kein eigener Audiostream. Anmeldedaten und Einstellungen bleiben im Browser; Anfragen gehen direkt an Spotify.</span><button class="danger" id="reset">Abmelden &amp; lokale Daten löschen</button></footer>
 <div id="stickyStatus" class="status" role="status" aria-live="polite"></div>
 </main>
 <script>
@@ -80,24 +125,36 @@ const API='https://api.spotify.com/v1/';
 const SCOPES='playlist-read-private playlist-read-collaborative playlist-modify-private user-library-read user-top-read user-read-playback-position user-read-recently-played user-read-playback-state user-modify-playback-state';
 const KEY='knallerbse.v1.';
 const LABELS={music:'Lieblingsmusik',kids:'Kinderlieder',podcast:'Podcasts',discovery:'Discovery',albums:'Alben'};
-const COLORS={music:'#477653',kids:'#e5b974',podcast:'#c7afc7',discovery:'#a7c7cf',albums:'#9aaf83'};
+const THEME_COLORS={light:{music:'#AD8073',kids:'#CFBB96',podcast:'#BBA7B5',discovery:'#A4B1A1',albums:'#879DA8'},dark:{music:'#D88D6D',kids:'#E7C77E',podcast:'#AEB5D0',discovery:'#A0B390',albums:'#A88D9D'}};
+let COLORS=THEME_COLORS.light;
 const MODES={family:{name:'Family Radio',kids:true,podcast:true,discovery:true,albums:false},adult:{name:'Just for me',kids:false,podcast:true,discovery:true,albums:false},music:{name:'Music only',kids:false,podcast:false,discovery:true,albums:false},album:{name:'Album Sessions',kids:false,podcast:false,discovery:false,albums:true}};
-const defaults=()=>({mode:'family',kids:true,podcast:true,discovery:true,albums:false,hours:12,weights:{music:55,kids:10,podcast:20,discovery:15,albums:25},liked:false,topTracks:false,newPods:false,skipPlayed:true,noRepeat:true,repeatShort:true,liveUpdate:true,sources:[],target:null,last:null,history:[]});
+const defaults=()=>({theme:'auto',mode:'family',kids:true,podcast:true,discovery:true,albums:false,hours:12,weights:{music:55,kids:10,podcast:20,discovery:15,albums:25},liked:false,topTracks:false,newPods:false,skipPlayed:true,noRepeat:true,repeatShort:true,liveUpdate:true,sources:[],target:null,last:null,history:[]});
 const $=id=>document.getElementById(id);
 function loadLocal(k,fallback){try{return JSON.parse(localStorage.getItem(KEY+k))??fallback}catch{return fallback}}
 function writeLocal(k,v){try{localStorage.setItem(KEY+k,JSON.stringify(v))}catch{throw Error('Der Browser kann keine lokalen Daten speichern. Bitte Safari außerhalb des Privatmodus verwenden.')}}
 function delLocal(k){try{localStorage.removeItem(KEY+k)}catch{}}
 let config=Object.assign(defaults(),loadLocal('config',{}));
 config.weights={...defaults().weights,...config.weights};
+function podcastDefaults(){return {policy:config.newPods?'current':'archive',days:30,paused:false,series:true,skipPlayed:config.skipPlayed!==false}}
+function podcastOptions(s){const o={...podcastDefaults(),...(s?.pod||{})};if(!['current','archive','chronological'].includes(o.policy))o.policy='archive';if(![1,3,7,30].includes(Number(o.days)))o.days=30;return o}
+config.sources=(Array.isArray(config.sources)?config.sources:[]).filter(s=>s&&['playlist','album','show'].includes(s.type)).map(s=>s.type==='show'?{...s,pod:podcastOptions(s)}:s);
+
 let token=loadLocal('token',null),library={playlist:[],album:[],show:[]},busy=false,connected=false,preview=[],profile=null,refreshing=null;
-let poolCache=null,toastTimer=null;
+let poolCache=null,toastTimer=null,activePage='radio',pickerCategory='music',libraryLoaded=false;const openGroups=new Set(),openPodSettings=new Set();
+const mediaTheme=typeof matchMedia==='function'?matchMedia('(prefers-color-scheme: dark)'):null;
+function resolvedTheme(){return config.theme==='dark'||(config.theme==='auto'&&mediaTheme?.matches)?'dark':'light'}
+function applyTheme(){const theme=resolvedTheme();COLORS=THEME_COLORS[theme];if(document.documentElement)document.documentElement.dataset.theme=theme;document.querySelector?.('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#20201F':'#F1ECE6');$('themeShortcut').textContent=theme==='dark'?'☀':'☾';$('themeShortcut').setAttribute('aria-label',theme==='dark'?'Hellen Modus auswählen':'Dunklen Modus auswählen');$('autoTheme').checked=config.theme==='auto';for(const t of ['light','dark']){const el=$(t+'Theme');el.classList.toggle('selected',t===theme);el.setAttribute('aria-pressed',String(t===theme))}}
+function changeTheme(mode){config.theme=mode;save();applyTheme();render()}
+mediaTheme?.addEventListener?.('change',()=>{if(config.theme==='auto'){applyTheme();render()}});
+function showPage(page,scroll=true){if(!['radio','sources','settings'].includes(page))return;activePage=page;for(const k of ['radio','sources','settings'])$(k+'Page').hidden=k!==page;for(const b of document.querySelectorAll('[data-tab]')){const on=b.dataset.tab===page;b.classList.toggle('active',on);b.setAttribute('aria-current',on?'page':'false')}if(scroll&&typeof window!=='undefined')window.scrollTo({top:0,behavior:'auto'})}
+
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 function save(){writeLocal('config',config)}
 function base64url(bytes){return btoa(String.fromCharCode(...bytes)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/g,'')}
 function random(n=48){return base64url(crypto.getRandomValues(new Uint8Array(n)))}
 function authError(){return new Error('Spotify-Anmeldung abgelaufen. Bitte erneut verbinden.')}
-function setStatus(msg,kind='normal',sticky=false){const box=$('status');box.textContent=msg;box.className='status'+(kind==='normal'?'':' '+kind);box.hidden=!msg;const bar=$('stickyStatus');bar.textContent=msg;bar.className='status'+(kind==='normal'?'':' '+kind)+(sticky&&msg?' show':'');clearTimeout(toastTimer);if(sticky&&msg)toastTimer=setTimeout(()=>bar.classList.remove('show'),kind==='normal'?4500:9000)}
-function setBusy(value){busy=value;document.querySelectorAll('button,input,select').forEach(e=>e.disabled=value||(!connected&&['load','addLink','generate','play'].includes(e.id))||(e.id==='play'&&!config.target));$('radio').classList.toggle('busy',value)}
+function setStatus(msg,kind='normal',sticky=false){const box=$(activePage==='sources'?'sourceStatus':'status');box.textContent=msg;box.className='status'+(kind==='normal'?'':' '+kind);box.hidden=!msg;const bar=$('stickyStatus');bar.textContent=msg;bar.className='status'+(kind==='normal'?'':' '+kind)+(sticky&&msg?' show':'');clearTimeout(toastTimer);if(sticky&&msg)toastTimer=setTimeout(()=>bar.classList.remove('show'),kind==='normal'?4500:9000)}
+function setBusy(value){busy=value;document.querySelectorAll('button,input,select').forEach(e=>e.disabled=value||(!connected&&['load','addLink','generate','play','openPicker'].includes(e.id))||(e.id==='play'&&!config.target));$('radio').classList.toggle('busy',value)}
 async function action(fn){if(busy)return;setBusy(true);try{await fn()}catch(err){setStatus(err.message||'Unbekannter Fehler.', 'error',true)}finally{setBusy(false);render()}}
 async function login(){if(!crypto.subtle)throw Error('Bitte die veröffentlichte HTTPS-Adresse der App in Safari öffnen.');const verifier=random(),state=random(24);const challenge=base64url(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(verifier))));writeLocal('oauth',{verifier,state,time:Date.now()});location.assign('https://accounts.spotify.com/authorize?'+new URLSearchParams({client_id:CLIENT_ID,response_type:'code',redirect_uri:REDIRECT,code_challenge_method:'S256',code_challenge:challenge,state,scope:SCOPES}));}
 async function tokenRequest(params){const resp=await fetch('https://accounts.spotify.com/api/token',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(params),cache:'no-store'});let d;try{d=await resp.json()}catch{throw Error('Spotify-Anmeldung antwortet nicht korrekt. Bitte erneut versuchen.')}if(!resp.ok){if(d.error==='invalid_grant'){delLocal('token');token=null;connected=false;throw authError()}throw Error('Spotify-Anmeldung fehlgeschlagen ('+resp.status+'). Bitte die Redirect-URL prüfen und erneut verbinden.')}if(!d.access_token)throw Error('Spotify hat kein Zugriffstoken zurückgegeben.');token={access:d.access_token,refresh:d.refresh_token||token?.refresh||null,expires:Date.now()+Number(d.expires_in||3600)*1000};writeLocal('token',token);return token.access}
@@ -117,20 +174,96 @@ async function pages(path,max=3000){let items=[],next=path;while(next&&items.len
 function idIsValid(id){return typeof id==='string'&&/^[A-Za-z0-9]{22}$/.test(id)}
 function uriInfo(uri){const m=String(uri||'').match(/^spotify:(track|episode|playlist|album|show):([A-Za-z0-9]{22})$/);return m?{type:m[1],id:m[2]}:null}
 function spotifyUrl(type,id){return 'https://open.spotify.com/'+type+'/'+id}
-function sourceLink(s){const a=document.createElement('a');a.textContent=s.name||s.id;a.href=spotifyUrl(s.type,s.id);a.target='_blank';a.rel='noopener noreferrer';return a}
+function displayName(s){const name=typeof s?.name==='string'?s.name.trim():'';return name&&(!['playlist','album','show'].includes(s?.type)||!idIsValid(name))?name:({playlist:'Unbenannte Playlist',album:'Unbenanntes Album',show:'Unbenannter Podcast',track:'Unbenannter Titel',episode:'Unbenannte Folge'}[s?.type]||'Unbenannte Quelle')}
+function sourceLink(s){const a=document.createElement('a');a.textContent=displayName(s);a.href=spotifyUrl(s.type,s.id);a.target='_blank';a.rel='noopener noreferrer';return a}
 function parseLink(value){const uri=uriInfo(value.trim());if(uri&&['playlist','album','show'].includes(uri.type))return uri;try{const u=new URL(value.trim());if(u.origin!=='https://open.spotify.com')return null;const m=u.pathname.match(/\/(playlist|album|show)\/([A-Za-z0-9]{22})\/?$/);if(m)return{type:m[1],id:m[2]}}catch{}return null}
-function assignSource(type,id,name,category){config.sources=config.sources.filter(s=>!(s.type===type&&s.id===id));if(category)config.sources.push({type,id,name,category});poolCache=null;save();renderSources();renderMix()}
-function listSources(type){const combined=new Map;for(const s of config.sources.filter(s=>s.type===type))combined.set(s.id,s);for(const s of library[type])if(idIsValid(s.id))combined.set(s.id,{type,id:s.id,name:s.name});return [...combined.values()].filter(s=>!(type==='playlist'&&s.id===config.target)).sort((a,b)=>a.name.localeCompare(b.name,'de'))}
-function renderSources(){const query=$('filter').value.toLowerCase();for(const [type,container] of [['playlist','playlistList'],['album','albumList'],['show','showList']]){const area=$(container);area.replaceChildren();let matches=listSources(type).filter(s=>s.name.toLowerCase().includes(query));if(!matches.length){const empty=document.createElement('div');empty.className='empty';empty.textContent=query?'Keine passenden Quellen.':'Noch keine Quellen. Bibliothek laden oder Link hinzufügen.';area.append(empty)}for(const s of matches){const actual=config.sources.find(x=>x.type===type&&x.id===s.id);const row=document.createElement('div');row.className='source-row';row.append(sourceLink(s));if(type==='playlist'){const select=document.createElement('select');select.setAttribute('aria-label',s.name+' Musikpool');for(const [value,name] of [['','Nicht enthalten'],['music','Lieblingsmusik'],['kids','Kinderlieder'],['discovery','Discovery']]){const opt=document.createElement('option');opt.value=value;opt.textContent=name;select.append(opt)}select.value=actual?.category||'';select.disabled=busy;select.onchange=()=>assignSource(type,s.id,s.name,select.value);row.append(select)}else{const check=document.createElement('input');check.type='checkbox';check.checked=!!actual;check.disabled=busy;check.setAttribute('aria-label',s.name+' ins Radio aufnehmen');check.onchange=()=>assignSource(type,s.id,s.name,check.checked?(type==='album'?'albums':'podcast'):'');row.append(check)}area.append(row)}}
+function assignSource(type,id,name,category){
+ const old=config.sources.find(s=>s.type===type&&s.id===id);
+ if(type==='playlist'&&id===config.target)return;
+ config.sources=config.sources.filter(s=>!(s.type===type&&s.id===id));
+ if(category){const source={...old,type,id,name,category};if(type==='show')source.pod=podcastOptions(source);config.sources.push(source);openGroups.add(category)}
+ poolCache=null;save();renderSources();renderMix()
+}
+function updatePodcast(s,patch){const found=config.sources.find(x=>x.type==='show'&&x.id===s.id);if(!found)return;found.pod={...podcastOptions(found),...patch};poolCache=null;save();renderSources()}
+function listSources(type){
+ const combined=new Map;for(const s of config.sources.filter(s=>s.type===type))combined.set(s.id,s);
+ for(const s of library[type])if(idIsValid(s.id)){const old=combined.get(s.id);combined.set(s.id,{...old,...s,type,name:s.name||old?.name||''})}
+ return [...combined.values()].filter(s=>!(type==='playlist'&&s.id===config.target)).sort((a,b)=>displayName(a).localeCompare(displayName(b),'de'))
+}
+function element(tag,cls,content){const e=document.createElement(tag);if(cls)e.className=cls;if(content!==undefined)e.textContent=content;return e}
+function optionSelect(opts,value,label,onchange){const e=element('select');e.setAttribute('aria-label',label);for(const [v,n] of opts){const o=element('option','',n);o.value=v;e.append(o)}e.value=String(value);e.disabled=busy;e.onchange=()=>onchange(e.value);return e}
+function smallButton(label,fn,cls='tiny-btn'){const b=element('button',cls,label);b.type='button';b.disabled=busy;b.onclick=fn;return b}
+function checkControl(label,checked,fn,cls='checkline'){const line=element('label',cls);const box=element('input');box.type='checkbox';box.checked=checked;box.disabled=busy;box.onchange=()=>fn(box.checked);line.append(box,document.createTextNode(label));return line}
+function renderPodcast(s){
+ const opt=podcastOptions(s),row=element('div','pod-row'+(opt.paused?' paused':'')),head=element('div','pod-head');head.append(sourceLink(s));
+ const pause=element('input','switch');pause.type='checkbox';pause.checked=!opt.paused;pause.disabled=busy;pause.setAttribute('role','switch');pause.setAttribute('aria-label',displayName(s)+' aktiv');pause.onchange=()=>updatePodcast(s,{paused:!pause.checked});const remove=smallButton('×',()=>assignSource(s.type,s.id,s.name,''),'tiny-btn remove');remove.setAttribute('aria-label',displayName(s)+' als Quelle entfernen');head.append(pause,remove);row.append(head);
+ if(opt.paused){row.append(element('p','paused-label','Pausiert – bleibt als Quelle gespeichert'));return row}
+ const details=element('details','pod-settings'),summary=element('summary','',({current:'Aktuelles',archive:'Zeitloses',chronological:'Fortlaufend'})[opt.policy]+' · Einstellungen');details.append(summary);details.open=openPodSettings.has(s.id);details.ontoggle=()=>{if(details.open)openPodSettings.add(s.id);else openPodSettings.delete(s.id)};const opts=element('div','pod-policy');opts.append(optionSelect([['current','Aktuelles · nur neue Folgen'],['archive','Zeitloses · neues & älteres'],['chronological','Fortlaufend · chronologisch']],opt.policy,displayName(s)+' Auswahlstrategie',v=>updatePodcast(s,{policy:v})));
+ if(opt.policy==='current'){const f=element('div','field');f.append(element('label','','Maximales Alter'),optionSelect([['1','1 Tag'],['3','3 Tage'],['7','7 Tage'],['30','30 Tage']],opt.days,displayName(s)+' maximales Alter',v=>updatePodcast(s,{days:Number(v)})));opts.append(f)}
+ opts.append(checkControl('Mehrteiler in richtiger Reihenfolge',opt.series,v=>updatePodcast(s,{series:v})),checkControl('Gehörte Folgen ausschließen',opt.skipPlayed,v=>updatePodcast(s,{skipPlayed:v})));details.append(opts);row.append(details);return row
+}
+function renderSelected(){
+ const groups=$('sourceGroups');groups.replaceChildren();
+ for(const cat of ['music','kids','podcast','albums','discovery']){
+   const items=config.sources.filter(s=>s.category===cat).sort((a,b)=>displayName(a).localeCompare(displayName(b),'de'));
+   const group=element('details','source-group'),summary=element('summary','group-summary'),dot=element('i','group-dot'),copy=element('span','group-copy');
+   dot.style.background=COLORS[cat];copy.append(element('b','',LABELS[cat]),element('small','',items.length+' '+(items.length===1?'Quelle':'Quellen')+(cat==='podcast'&&items.some(s=>podcastOptions(s).paused)?' · '+items.filter(s=>podcastOptions(s).paused).length+' pausiert':'')));
+   summary.append(dot,copy);group.append(summary);group.open=openGroups.has(cat);group.ontoggle=()=>{if(group.open)openGroups.add(cat);else openGroups.delete(cat)};
+   const content=element('div','group-content');if(!items.length)content.append(element('div','empty','Noch keine Quellen.'));
+   for(const s of items){
+     if(s.type==='show'){content.append(renderPodcast(s));continue}
+     const row=element('div','source-row');row.append(sourceLink(s));
+     if(s.type==='playlist')row.append(optionSelect([['music','Lieblingsmusik'],['kids','Kinderlieder'],['discovery','Discovery']],s.category,displayName(s)+' Musikpool',v=>assignSource(s.type,s.id,s.name,v)));
+     row.append(smallButton('×',()=>assignSource(s.type,s.id,s.name,''),'tiny-btn remove'));row.lastChild?.setAttribute('aria-label',displayName(s)+' als Quelle entfernen');content.append(row)
+   }
+   content.append(smallButton('＋ Quelle hinzufügen',()=>openSourcePicker(cat),'secondary add-source'));group.append(content);groups.append(group)
+ }
+}
+function renderSources(){
+ renderSelected();
+ const query=$('filter').value.toLowerCase(),typePicked=$('pickerType').value||'playlist',own=($('ownerFilter').value||'own')==='own';
+ $('ownerFilter').hidden=typePicked!=='playlist';$('playlistCategoryRow').hidden=typePicked!=='playlist';
+ for(const [type,container] of [['playlist','playlistList'],['album','albumList'],['show','showList']]){
+   const area=$(container);area.hidden=type!==typePicked;area.replaceChildren();if(area.hidden||$('sources').hidden)continue;let matches=listSources(type).filter(s=>displayName(s).toLowerCase().includes(query));
+   if(type==='playlist'&&own)matches=matches.filter(s=>s.ownerId&&s.ownerId===profile?.id);
+   if(!matches.length){area.append(element('div','empty',!libraryLoaded?'Bibliothek laden oder Spotify-Link hinzufügen.':query?'Keine passenden Quellen.':type==='playlist'&&own?'Keine eigenen Playlists gefunden. Wechsle ggf. auf „Alle Playlists“.':'Keine passenden Quellen gefunden.'));continue}
+   for(const s of matches){
+     const actual=config.sources.find(x=>x.type===type&&x.id===s.id),row=element('div','source-row'),name=element('div','source-name');name.append(sourceLink(s));
+     if(type==='playlist'&&s.ownerId&&s.ownerId!==profile?.id)name.append(element('small','','Fremde Playlist'));row.append(name);
+     if(type==='playlist'){
+       if(actual)row.append(optionSelect([['','Nicht enthalten'],['music','Lieblingsmusik'],['kids','Kinderlieder'],['discovery','Discovery']],actual.category,displayName(s)+' Musikpool',v=>assignSource(type,s.id,s.name,v)));
+       else row.append(smallButton('＋ Hinzufügen',()=>assignSource(type,s.id,s.name,['music','kids','discovery'].includes(pickerCategory)?pickerCategory:'music')));
+     }else{
+       const check=element('input');check.type='checkbox';check.checked=!!actual;check.disabled=busy;check.setAttribute('aria-label',displayName(s)+' ins Radio aufnehmen');check.onchange=()=>assignSource(type,s.id,s.name,check.checked?(type==='album'?'albums':'podcast'):'');row.append(check)
+     }
+     area.append(row)
+   }
+ }
  const counts={playlist:config.sources.filter(s=>s.type==='playlist').length,album:config.sources.filter(s=>s.type==='album').length,show:config.sources.filter(s=>s.type==='show').length};
  $('sourceSummary').textContent=counts.playlist+' Playlists · '+counts.album+' Alben · '+counts.show+' Podcasts'+(config.liked?' · Lieblingssongs':'')+(config.topTracks?' · Top-Songs':'');
 }
-async function loadLibrary(){setStatus('Lade deine Spotify-Bibliothek …','normal',true);let problems=[];for(const [type,path,get] of [['playlist','me/playlists?limit=50',x=>x],['album','me/albums?limit=50',x=>x.album],['show','me/shows?limit=50',x=>x.show]]){try{library[type]=(await pages(path,1000)).map(get).filter(Boolean).map(s=>({id:s.id,name:s.name}))}catch(e){if(e.status===401||!token)throw e;problems.push(type+': '+e.message)}}renderSources();setStatus(problems.length?'Bibliothek teilweise geladen:\n'+problems.join('\n'):'Bibliothek geladen. Wähle jetzt deine Quellen.',problems.length?'warning':'normal',true)}
+function openSourcePicker(category='music'){if(!connected)return;pickerCategory=category;$('pickerType').value=category==='podcast'?'show':category==='albums'?'album':'playlist';$('ownerFilter').value='own';$('playlistCategory').value=['music','kids','discovery'].includes(category)?category:'music';$('filter').value='';$('linkCategory').value=['music','kids','discovery'].includes(category)?category:'music';$('sources').hidden=false;renderSources();$('sources').scrollIntoView?.({behavior:'smooth',block:'start'});if(!libraryLoaded)action(loadLibrary)}
+async function loadLibrary(){
+ setStatus('Lade deine Spotify-Bibliothek …','normal',true);let problems=[];
+ for(const [type,path,get] of [['playlist','me/playlists?limit=50',x=>x],['album','me/albums?limit=50',x=>x.album],['show','me/shows?limit=50',x=>x.show]]){
+   try{library[type]=(await pages(path,1000)).map(get).filter(Boolean).map(s=>({id:s.id,name:typeof s.name==='string'?s.name:'',ownerId:s.owner?.id||null}));for(const selected of config.sources.filter(x=>x.type===type)){const fresh=library[type].find(x=>x.id===selected.id);if(fresh?.name&&!idIsValid(fresh.name))selected.name=fresh.name}}
+   catch(e){if(e.status===401||!token)throw e;problems.push(type+': '+e.message)}
+ }
+ libraryLoaded=true;save();renderSources();setStatus(problems.length?'Bibliothek teilweise geladen:\n'+problems.join('\n'):'Bibliothek geladen. Wähle jetzt deine Quellen.',problems.length?'warning':'success',true)
+}
 async function addLink(){const s=parseLink($('sourceUrl').value);if(!s)throw Error('Bitte einen direkten Spotify-Link zu einer Playlist, einem Album oder Podcast einfügen.');if(s.id===config.target&&s.type==='playlist')throw Error('Das Tagesprogramm selbst kann keine Quelle sein.');const singular=await api((s.type==='playlist'?'playlists':s.type+'s')+'/'+s.id+(s.type==='playlist'?'?fields=id,name':''));if(s.type==='playlist'){try{await api('playlists/'+s.id+'/items?limit=1&additional_types=track,episode')}catch(e){throw Error('Diese Playlist kann nicht gelesen werden. Spotify-eigene Listen können gesperrt sein. '+e.message)}}assignSource(s.type,s.id,singular.name||s.id,s.type==='playlist'?$('linkCategory').value:s.type==='album'?'albums':'podcast');$('sourceUrl').value='';setStatus('Quelle hinzugefügt: '+singular.name,'normal',true)}
 function activeWeights(){if(config.mode==='album')return {music:0,kids:0,podcast:0,discovery:0,albums:Math.max(1,config.weights.albums)};
 return{music:Math.max(0,+config.weights.music||0),kids:config.kids?Math.max(0,+config.weights.kids||0):0,podcast:config.podcast?Math.max(0,+config.weights.podcast||0):0,discovery:config.discovery?Math.max(0,+config.weights.discovery||0):0,albums:config.albums?Math.max(0,+config.weights.albums||0):0}}
-function renderMix(){const w=activeWeights(),total=Object.values(w).reduce((a,b)=>a+b,0);$('mixbar').replaceChildren();$('legend').replaceChildren();const entries=Object.entries(w);let pct=entries.map(([k,v])=>total?Math.floor(v/total*100):0);let rem=total?100-pct.reduce((a,b)=>a+b,0):0;for(const i of entries.map((x,i)=>i).sort((a,b)=>(entries[b][1]/total*100-pct[b])-(entries[a][1]/total*100-pct[a]))){if(rem>0&&entries[i][1]>0){pct[i]++;rem--}}
- entries.forEach(([k,v],i)=>{if(v>0){const bar=document.createElement('span');bar.style.width=pct[i]+'%';bar.style.background=COLORS[k];$('mixbar').append(bar)}const line=document.createElement('span');const sw=document.createElement('i');sw.className='swatch';sw.style.background=COLORS[k];line.append(sw,document.createTextNode(LABELS[k]));const b=document.createElement('b');b.textContent=pct[i]+' %';line.append(b);$('legend').append(line)});$('hoursLabel').textContent=config.hours+' Std.'}
+function renderMixChart(w,barId,legendId){
+ const total=Object.values(w).reduce((a,b)=>a+b,0);$(barId).replaceChildren();$(legendId).replaceChildren();const entries=Object.keys(LABELS).map(k=>[k,Math.max(0,Number(w[k])||0)]);let pct=entries.map(([k,v])=>total?Math.floor(v/total*100):0);let rem=total?100-pct.reduce((a,b)=>a+b,0):0;
+ for(const i of entries.map((x,i)=>i).sort((a,b)=>(entries[b][1]/total*100-pct[b])-(entries[a][1]/total*100-pct[a]))){if(rem>0&&entries[i][1]>0){pct[i]++;rem--}}
+ entries.forEach(([k,v],i)=>{if(v>0){const bar=element('span');bar.style.width=pct[i]+'%';bar.style.background=COLORS[k];$(barId).append(bar)}const line=element('span');const sw=element('i','swatch');sw.style.background=COLORS[k];line.append(sw,document.createTextNode(LABELS[k]));const b=element('b','',pct[i]+' %');line.append(b);$(legendId).append(line)})
+}
+function renderMix(){
+ renderMixChart(activeWeights(),'mixbar','legend');$('hoursLabel').textContent=config.hours+' Std.';
+ $('actualMix').hidden=!config.last?.totals;if(config.last?.totals)renderMixChart(config.last.totals,'actualBar','actualLegend');
+ const warnings=Array.isArray(config.last?.warnings)?config.last.warnings:[];$('programWarnings').hidden=!warnings.length;$('warningSummary').textContent=warnings.length+' '+(warnings.length===1?'Hinweis':'Hinweise')+' zum Programm';$('warningList').replaceChildren();for(const warning of warnings)$('warningList').append(element('li','',warning));
+}
 function duration(ms){const n=Math.round(ms/60000);return Math.floor(n/60)+'h '+String(n%60).padStart(2,'0')+'m'}
 function render(){const ready=connected;$('welcome').hidden=ready;$('account').textContent=ready?'Verbunden ✓':'Verbinden';$('connectionDot').classList.toggle('yes',ready);$('connectionText').textContent=ready?'Mit Spotify verbunden':'Noch nicht mit Spotify verbunden';$('modeBadge').textContent=MODES[config.mode]?.name||'Eigener Mix';$('modeHint').textContent=config.target?'Ein Klick passt deine Radio-Playlist an.':'Wähle einen Modus oder passe ihn an.';document.querySelectorAll('[data-mode]').forEach(e=>{const on=e.dataset.mode===config.mode;e.classList.toggle('active',on);e.setAttribute('aria-pressed',String(on))});for(const k of ['kids','podcast','discovery','albums','liked','topTracks','newPods','skipPlayed','noRepeat','repeatShort','liveUpdate'])$(k).checked=!!config[k];$('hours').value=String(config.hours);
  $('openSpotify').hidden=!idIsValid(config.target);if(idIsValid(config.target))$('openSpotify').href=spotifyUrl('playlist',config.target);
@@ -138,33 +271,95 @@ function render(){const ready=connected;$('welcome').hidden=ready;$('account').t
  $('previewSection').hidden=preview.length===0;$('preview').replaceChildren();for(const item of preview.slice(0,18)){const info=uriInfo(item.uri);if(!info)continue;const li=document.createElement('li');const sw=document.createElement('i');sw.className='swatch';sw.style.background=COLORS[item.category];const a=sourceLink({type:info.type,id:info.id,name:item.name});const min=document.createElement('span');min.className='mini';min.textContent=Math.max(1,Math.round(item.ms/60000))+' min';li.append(sw,a,min);$('preview').append(li)}renderMix();renderSources();setBusy(busy)
 }
 function buildWeights(){for(const [k,name] of Object.entries(LABELS)){const row=document.createElement('div');row.className='range';const label=document.createElement('label');label.htmlFor='w_'+k;label.textContent=name;const out=document.createElement('output');const input=document.createElement('input');input.type='range';input.min='0';input.max='100';input.step='5';input.value=config.weights[k];input.id='w_'+k;out.textContent=input.value;input.oninput=()=>{config.weights[k]=Number(input.value);out.textContent=input.value;renderMix();save()};row.append(label,out,input);$('weights').append(row)}}
-function track(obj,cat){if(!obj||obj.is_local||obj.is_playable===false||obj.restrictions||!Number.isFinite(obj.duration_ms)||obj.duration_ms<=0)return null;const info=uriInfo(obj.uri);if(!info||info.type!==(cat==='podcast'?'episode':'track'))return null;return{uri:obj.uri,name:obj.name||'Spotify-Titel',ms:obj.duration_ms,category:cat,release:obj.release_date||'',show:obj.show?.id||'',played:!!obj.resume_point?.fully_played}}
+function track(obj,cat){if(!obj||obj.is_local||obj.is_playable===false||obj.restrictions?.reason||!Number.isFinite(obj.duration_ms)||obj.duration_ms<=0)return null;const info=uriInfo(obj.uri);if(!info||info.type!==(cat==='podcast'?'episode':'track'))return null;return{uri:obj.uri,name:obj.name||'Spotify-Titel',ms:obj.duration_ms,category:cat,release:obj.release_date||'',show:obj.show?.id||'',played:!!obj.resume_point?.fully_played}}
 function unique(arr){return [...new Map(arr.filter(Boolean).map(x=>[x.uri,x])).values()]}
 function shuffled(arr){arr=arr.slice();for(let i=arr.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[arr[i],arr[j]]=[arr[j],arr[i]]}return arr}
 const sumMs=arr=>arr.reduce((s,x)=>s+x.ms,0);
 function prioritize(arr,avoid){return shuffled(arr).sort((a,b)=>Number(avoid.has(a.uri))-Number(avoid.has(b.uri)))}
-async function getPools(force){const fingerprint=JSON.stringify({s:config.sources,liked:config.liked,top:config.topTracks,newer:config.newPods,skip:config.skipPlayed});if(!force&&poolCache?.key===fingerprint&&Date.now()-poolCache.time<10*60000)return poolCache.data;
- const pools={music:[],kids:[],discovery:[],podcast:[],albums:[]},warnings=[],podcasts=[];let num=0;
- const sourceError=(s,e)=>{if(!token||e.status===429||e.status===401)throw e; if(s.category==='kids')throw Error('Kids-Quelle „'+s.name+'“ konnte nicht geladen werden. Damit Kinderlieder nicht versehentlich im Erwachsenenmix landen, bitte die Quelle prüfen. '+e.message);warnings.push('„'+s.name+'“ übersprungen: '+e.message)};
- for(const s of config.sources){setStatus('Lade Quellen ('+(++num)+'/'+config.sources.length+') …','normal',true);try{if(s.type==='playlist'){if(s.id===config.target)continue;const results=await pages('playlists/'+s.id+'/items?limit=100&additional_types=track,episode&market=DE',3000);if(results.length===3000)warnings.push('„'+s.name+'“: maximal 3.000 Titel geladen.');for(const r of results){const x=r.item??r.track;if(!x)continue;const t=track(x,s.category);if(t)pools[s.category].push(t)}}
- else if(s.type==='album'){const results=await pages('albums/'+s.id+'/tracks?limit=50&market=DE',500);const album=results.map(x=>track(x,'albums'));if(results.length&&album.every(Boolean)&&results.length<500)pools.albums.push({id:s.id,tracks:album,ms:sumMs(album)});else warnings.push('Album „'+s.name+'“ nicht vollständig verfügbar.')}
- else if(s.type==='show'){const results=await pages('shows/'+s.id+'/episodes?limit=50&market=DE',50);const ep=results.map(x=>track(x,'podcast')).filter(Boolean).map(x=>({...x,show:s.id})).filter(x=>!config.skipPlayed||!x.played).filter(x=>!config.newPods||(Date.parse(x.release)>=Date.now()-30*86400000)).sort((a,b)=>b.release.localeCompare(a.release));podcasts.push(ep.slice(0,12))}
- }catch(e){sourceError(s,e)}}
- if(config.liked){try{pools.music.push(...(await pages('me/tracks?limit=50&market=DE',3000)).map(x=>track(x.track,'music')).filter(Boolean))}catch(e){sourceError({name:'Lieblingssongs',category:'music'},e)}}
- if(config.topTracks){try{pools.music.push(...(await pages('me/top/tracks?limit=50&time_range=medium_term',100)).map(x=>track(x,'music')).filter(Boolean))}catch(e){sourceError({name:'Top-Songs',category:'music'},e)}}
- // One recent episode per show before a second one; each round sorted newest first.
- for(let i=0;i<12;i++)pools.podcast.push(...podcasts.map(p=>p[i]).filter(Boolean).sort((a,b)=>b.release.localeCompare(a.release)));
- for(const k of ['music','kids','discovery','podcast'])pools[k]=unique(pools[k]);
- // A song explicitly in the Kids pool may never leak into an adult pool, even with Kids switched off.
- const childUris=new Set(pools.kids.map(x=>x.uri));pools.music=pools.music.filter(x=>!childUris.has(x.uri));pools.discovery=pools.discovery.filter(x=>!childUris.has(x.uri));pools.albums=pools.albums.filter(a=>!a.tracks.some(x=>childUris.has(x.uri)));
+// Multi-part recognition is deliberately conservative: matching stem + show,
+// explicit part marker and a unique, compatible predecessor for every part.
+const ROMAN=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX'];
+function partNumber(s){if(!s)return null;const t=String(s).toUpperCase();const n=/^\d+$/.test(t)?Number(t):ROMAN.indexOf(t);return n>=1&&n<=20?n:null}
+function parsePart(title){
+ const value=String(title||'').normalize('NFC');
+ const pattern=/(?:^|[\s(\[–—:·-])(?:(?:teil|part)\s*([0-9]{1,2}|[IVX]{1,5})(?:\s*(?:\/|von\b|of\b)\s*([0-9]{1,2}|[IVX]{1,5}))?|([0-9]{1,2})\s*\/\s*([0-9]{1,2}))(?=$|[\s)\]–—:,.!?·-])/i;
+ const m=value.match(pattern);if(!m)return null;const part=partNumber(m[1]||m[3]),count=partNumber(m[2]||m[4]);if(!part||((m[2]||m[4])&&(!count||count<2||part>count)))return null;
+ const stem=(value.slice(0,m.index)+value.slice(m.index+m[0].length)).normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+ return stem?{stem,part,count}:null
+}
+function podcastCandidates(objects,source,now=Date.now()){
+ const options=podcastOptions(source),ageDays=Number(options.days)||30;
+ const rows=objects.filter(o=>o&&uriInfo(o.uri)?.type==='episode').map(obj=>({obj,uri:obj.uri,t:track(obj,'podcast'),played:obj.resume_point?.fully_played===true,part:options.series?parsePart(obj.name):null,release:obj.release_date||''}));
+ const eligible=r=>!!r.t&&(!options.skipPlayed||!r.played)&&(options.policy!=='current'||(Number.isFinite(Date.parse(r.release))&&Date.parse(r.release)>=now-ageDays*86400000));
+ const groups=new Map;for(const row of rows){if(!row.part)continue;const list=groups.get(row.part.stem)||[];list.push(row);groups.set(row.part.stem,list)}
+ let base=rows.filter(eligible).sort((a,b)=>b.release.localeCompare(a.release));
+ if(options.policy==='chronological')base.reverse();
+ if(options.policy==='archive'&&base.length>3){const recent=base.slice(0,Math.min(5,Math.ceil(base.length/3))),archive=shuffled(base.slice(recent.length)),interleaved=[];while(recent.length||archive.length){if(recent.length)interleaved.push(recent.shift());if(archive.length)interleaved.push(archive.shift())}base=interleaved}
+ const ordered=[],included=new Set,blocked=new Set,visiting=new Set;let held=0;
+ function add(row){
+   if(included.has(row.uri))return true;if(blocked.has(row.uri)||visiting.has(row.uri)||!eligible(row))return false;
+   visiting.add(row.uri);let ok=true;
+   if(row.part?.part>1){
+     const peers=groups.get(row.part.stem)||[];
+     for(let i=1;i<row.part.part;i++){
+       const matches=peers.filter(p=>p.part.part===i&&(!row.part.count||!p.part.count||p.part.count===row.part.count));
+       if(matches.length!==1){ok=false;break}
+       const previous=matches[0];
+       // A fully heard predecessor satisfies the dependency unless it is also
+       // chosen for replay, in which case include it before the continuation.
+       if(eligible(previous)){if(!add(previous)){ok=false;break}}
+       else if(!previous.played){ok=false;break}
+     }
+   }
+   visiting.delete(row.uri);if(!ok){blocked.add(row.uri);held++;return false}
+   if(!included.has(row.uri)){included.add(row.uri);ordered.push({...row.t,show:source.id})}return true
+ }
+ for(const row of base)add(row);
+ return {items:ordered.slice(0,30),held}
+}
+async function getPools(force){
+ const fingerprint=JSON.stringify({s:config.sources,liked:config.liked,top:config.topTracks,newer:config.newPods,skip:config.skipPlayed});if(!force&&poolCache?.key===fingerprint&&Date.now()-poolCache.time<10*60000)return poolCache.data;
+ const pools={music:[],kids:[],discovery:[],podcast:[],albums:[],albumTracks:[]},warnings=[],podcasts=[];let num=0;
+ const sourceError=(s,e)=>{if(!token||e.status===429||e.status===401)throw e; if(s.category==='kids')throw Error('Kids-Quelle „'+displayName(s)+'“ konnte nicht geladen werden. Damit Kinderlieder nicht versehentlich im Erwachsenenmix landen, bitte die Quelle prüfen. '+e.message);warnings.push('„'+displayName(s)+'“ übersprungen: '+e.message)};
+ for(const s of config.sources){
+   setStatus('Lade Quellen ('+(++num)+'/'+config.sources.length+') …','normal',true);
+   try{
+     if(s.type==='playlist'){
+       if(s.id===config.target)continue;const results=await pages('playlists/'+s.id+'/items?limit=100&additional_types=track,episode&market=DE',3000);
+       if(results.length===3000)warnings.push('„'+displayName(s)+'“: maximal 3.000 Titel geladen.');
+       for(const r of results){const x=r.item??r.track;if(!x)continue;const t=track(x,s.category);if(t&&pools[s.category])pools[s.category].push(t)}
+     }else if(s.type==='album'){
+       const results=await pages('albums/'+s.id+'/tracks?limit=50&market=DE',500),album=results.map(x=>track(x,'albums')),available=album.filter(Boolean);
+       pools.albumTracks.push(...available.map(t=>({...t,category:'music'})));
+       if(results.length&&album.every(Boolean)&&results.length<500)pools.albums.push({id:s.id,tracks:album,ms:sumMs(album)});
+       else if(available.length)warnings.push('Album „'+displayName(s)+'“: '+available.length+' verfügbare Einzeltitel für Lieblingsmusik; als ganzes Album nicht verfügbar.');
+       else warnings.push('Album „'+displayName(s)+'“: keine verfügbaren Titel.');
+     }else if(s.type==='show'){
+       const opt=podcastOptions(s);if(opt.paused)continue;
+       const cap=opt.policy==='chronological'?500:opt.policy==='archive'?150:100;
+       const results=await pages('shows/'+s.id+'/episodes?limit=50&market=DE',cap);
+       if(opt.policy==='chronological'&&results.length>=cap)warnings.push('„'+displayName(s)+'“: chronologische Auswahl ist auf die letzten '+cap+' abrufbaren Folgen begrenzt.');
+       const selected=podcastCandidates(results,s);
+       if(selected.held)warnings.push('„'+displayName(s)+'“: '+selected.held+' Fortsetzung(en) zurückgestellt, weil vorherige Teile fehlen oder nicht verfügbar sind.');
+       podcasts.push(selected.items)
+     }
+   }catch(e){sourceError(s,e)}
+ }
+ if(config.liked){try{pools.music.push(...(await pages('me/tracks?limit=50&market=DE',3000)).map(x=>track(x.track,'music')).filter(Boolean))}catch(e){sourceError({type:'playlist',name:'Lieblingssongs',category:'music'},e)}}
+ if(config.topTracks){try{pools.music.push(...(await pages('me/top/tracks?limit=50&time_range=medium_term',100)).map(x=>track(x,'music')).filter(Boolean))}catch(e){sourceError({type:'playlist',name:'Top-Songs',category:'music'},e)}}
+ // One episode per show before the next, preserving each show's own ordering.
+ for(let i=0;i<30;i++)pools.podcast.push(...podcasts.map(p=>p[i]).filter(Boolean).sort((a,b)=>b.release.localeCompare(a.release)));
+ for(const k of ['music','kids','discovery','podcast','albumTracks'])pools[k]=unique(pools[k]);
+ // Explicitly assigned children's music cannot leak into adult modes.
+ const childUris=new Set(pools.kids.map(x=>x.uri));pools.music=pools.music.filter(x=>!childUris.has(x.uri));pools.discovery=pools.discovery.filter(x=>!childUris.has(x.uri));pools.albumTracks=pools.albumTracks.filter(x=>!childUris.has(x.uri));pools.albums=pools.albums.filter(a=>!a.tracks.some(x=>childUris.has(x.uri)));
  const favorites=new Set(pools.music.map(x=>x.uri));pools.discovery=pools.discovery.filter(x=>!favorites.has(x.uri));
  const data={pools,warnings,childUris};poolCache={key:fingerprint,time:Date.now(),data};return data
 }
 function makeProgram(input,w,hours,avoid,repeat,first=null){
  const {pools,childUris}=input;const target=hours*3600000,totals=Object.fromEntries(Object.keys(LABELS).map(k=>[k,0])),result=[],used=new Set();
  const raw={music:pools.music.slice(),kids:pools.kids.slice(),discovery:pools.discovery.slice(),podcast:pools.podcast.slice(),albums:pools.albums.slice()};
- // Albums can be ordinary favorite tracks when whole-album blocks are disabled, regardless of cached mode.
- if(!w.albums)raw.music=unique([...raw.music,...raw.albums.flatMap(a=>a.tracks.map(t=>({...t,category:'music'})))]);
+ // Available songs from incomplete albums also go into the ordinary music pool.
+ raw.music=unique([...raw.music,...(pools.albumTracks||raw.albums.flatMap(a=>a.tracks.map(t=>({...t,category:'music'}))))]);
  if(w.albums){const reserved=new Set(raw.albums.flatMap(a=>a.tracks.map(t=>t.uri)));const fresh=raw.music.filter(t=>!reserved.has(t.uri));raw.music=fresh;raw.discovery=raw.discovery.filter(t=>!reserved.has(t.uri));}
  const musicUris=new Set(raw.music.map(x=>x.uri));raw.discovery=raw.discovery.filter(x=>!musicUris.has(x.uri));
  const albumList=shuffled(raw.albums).sort((a,b)=>a.tracks.filter(x=>avoid.has(x.uri)).length-b.tracks.filter(x=>avoid.has(x.uri)).length);
@@ -256,7 +451,10 @@ async function publish(force=false,live=false){
  let first=null;if(isRadioPlaying(before,config.target)&&before.item){const info=uriInfo(before.item.uri);let cat=childUris.has(before.item.uri)?'kids':info?.type==='episode'?'podcast':'music';
   if(!childUris.has(before.item.uri)&&info?.type==='track'){if(pools.discovery.some(t=>t.uri===before.item.uri)&&!pools.music.some(t=>t.uri===before.item.uri))cat='discovery';else if(config.mode==='album'||(w.albums&&pools.albums.some(a=>a.tracks.some(t=>t.uri===before.item.uri))))cat='albums'}
   // Never preserve a song in Album Sessions, to keep full-album ordering.
-  if(cat!=='albums'&&config.mode!=='album'&&w[cat]>0&&w[cat]!==undefined)first=track(before.item,cat)
+  if(cat!=='albums'&&config.mode!=='album'&&w[cat]>0&&w[cat]!==undefined){
+    if(cat==='podcast'){const p=pools.podcast.find(x=>x.uri===before.item.uri);if(p&&pools.podcast.find(x=>x.show===p.show)?.uri===p.uri)first=p}
+    else first=track(before.item,cat)
+  }
  }
  const plan=makeProgram(input,w,Number(config.hours),avoid,config.repeatShort,first);if(plan.items.length===0)throw Error(config.mode==='album'?'Bitte unter „Meine Quellen“ mindestens ein verfügbares Lieblingsalbum auswählen.':'Keine passenden Titel. Bitte unter „Meine Quellen“ Musik, Kinderlieder oder Podcasts auswählen.');
  if(plan.missing.length)warnings.push('Keine verfügbaren Inhalte für: '+plan.missing.map(k=>LABELS[k]).join(', ')+'. Der Mix nutzt stattdessen vorhandene Quellen.');
@@ -269,11 +467,12 @@ async function publish(force=false,live=false){
  const old=(await pages('playlists/'+target+'/items?limit=100&additional_types=track,episode',3000)).map(x=>x.item??x.track).map(x=>x?.uri).filter(x=>uriInfo(x));
  if(old.length>=3000)throw Error('Die Radio-Playlist ist zu groß für ein sicheres Update. Bitte eine neue Radio-Playlist verwenden.');
  let wrote=false;try{await api('playlists/'+target+'/items','PUT',{uris:uris.slice(0,100)});wrote=true;for(let i=100;i<uris.length;i+=100)await api('playlists/'+target+'/items','POST',{uris:uris.slice(i,i+100)})}catch(e){if(wrote){try{await api('playlists/'+target+'/items','PUT',{uris:old.slice(0,100)});for(let i=100;i<old.length;i+=100)await api('playlists/'+target+'/items','POST',{uris:old.slice(i,i+100)});throw Error('Playlist-Update fehlgeschlagen. Das vorherige Programm wurde wiederhergestellt. '+e.message)}catch(restore){if(restore.message.startsWith('Playlist-Update'))throw restore;throw Error('Playlist nur teilweise aktualisiert. Bitte erneut auf „Neues Tagesprogramm“ tippen. '+e.message)}}throw e}
- config.last={time:Date.now(),ms:plan.ms,songs:plan.items.filter(x=>x.category!=='podcast').length,pods:plan.items.filter(x=>x.category==='podcast').length,mode:config.mode};
+ config.last={time:Date.now(),ms:plan.ms,songs:plan.items.filter(x=>x.category!=='podcast').length,pods:plan.items.filter(x=>x.category==='podcast').length,mode:config.mode,totals:plan.totals,warnings:[]};
  config.history=[...(config.history||[]).filter(h=>Date.now()-h.time<7*86400000).slice(-2),{time:Date.now(),uris:unique(plan.items.filter(t=>t.category!=='podcast')).map(t=>t.uri)}];save();preview=plan.items;
  if(isRadioPlaying(before,target)){try{const latest=await getPlayer();if(isRadioPlaying(latest,target)&&latest.item?.uri===before.item?.uri&&latest.device.id===before.device.id){const keep=first&&plan.items[0]?.uri===latest.item.uri;const warning=await startOnDevice(target,latest.device.id,0,keep?(latest.progress_ms||0):0);if(warning)warnings.push(warning);warnings.push(keep?'Laufendes Radio neu geladen; Fortsetzung an der bisherigen Stelle versucht.':'Laufendes Radio mit dem neuen Mix gestartet.')}else warnings.push('Wiedergabe hat sich während des Updates verändert. Öffne das Radio neu, um den Mix sicher zu übernehmen.')}catch(e){warnings.push('Playlist aktualisiert, aber Wiedergabe konnte nicht neu gestartet werden. Bitte in Spotify erneut starten.')}}
  else if(live)warnings.push('Playlist aktualisiert. Bei bereits laufender Wiedergabe kann Spotify noch alte Titel in der Warteschlange haben.');
- setStatus('Dein Programm ist fertig: '+duration(plan.ms)+' · '+plan.items.length+' Titel.\n'+[...new Set(warnings)].join('\n'),warnings.length?'warning':'normal',true)
+ config.last.warnings=[...new Set(warnings)];save();$('programWarnings').open=false;
+ setStatus('✓ Dein Programm ist fertig: '+duration(plan.ms)+' · '+plan.items.length+' Titel.','success',true)
 }
 async function play(){if(!idIsValid(config.target))throw Error('Erstelle zuerst ein Tagesprogramm.');let p=await getPlayer();let device=p?.device;if(!device?.id||device.is_restricted){const d=await api('me/player/devices');device=(d?.devices||[]).find(x=>x.is_active&&!x.is_restricted);if(!device?.id)throw Error('Kein aktives Spotify-Gerät gefunden. Öffne Spotify, spiele kurz Musik und versuche es erneut – oder öffne die Playlist direkt.')}
  const warn=await startOnDevice(config.target,device.id);setStatus('Wiedergabe auf '+(device.name||'Spotify-Gerät')+' angefordert.'+(warn?' '+warn:''),warn?'warning':'normal',true)}
@@ -282,10 +481,14 @@ for(const e of document.querySelectorAll('[data-mode]'))e.onclick=()=>action(()=
 for(const k of ['kids','podcast','discovery','albums'])$(k).onchange=()=>{if(busy)return;config[k]=$(k).checked;config.mode='custom';action(()=>quick(null))};
 for(const k of ['liked','topTracks','newPods','skipPlayed','noRepeat','repeatShort','liveUpdate'])$(k).onchange=()=>{config[k]=$(k).checked;if(['liked','topTracks','newPods','skipPlayed'].includes(k))poolCache=null;save();render()};
 $('hours').onchange=()=>{config.hours=Number($('hours').value);save();renderMix()};
-$('filter').oninput=renderSources;$('connect').onclick=()=>action(login);$('account').onclick=()=>{if(connected){$('settings').open=true;$('settings').scrollIntoView({behavior:'smooth'})}else action(login)};
+for(const el of document.querySelectorAll('[data-tab]'))el.onclick=()=>showPage(el.dataset.tab);
+$('filter').oninput=renderSources;$('pickerType').onchange=()=>{pickerCategory=$('pickerType').value==='show'?'podcast':$('pickerType').value==='album'?'albums':($('playlistCategory').value||'music');renderSources()};
+$('playlistCategory').onchange=()=>{pickerCategory=$('playlistCategory').value;renderSources()};
+$('ownerFilter').onchange=renderSources;$('openPicker').onclick=()=>openSourcePicker();$('closePicker').onclick=()=>{$('sources').hidden=true};$('lightTheme').onclick=()=>changeTheme('light');$('darkTheme').onclick=()=>changeTheme('dark');$('autoTheme').onchange=()=>changeTheme($('autoTheme').checked?'auto':resolvedTheme());$('themeShortcut').onclick=()=>changeTheme(resolvedTheme()==='dark'?'light':'dark');
+$('connect').onclick=()=>action(login);$('account').onclick=()=>{if(connected)showPage('settings');else action(login)};
 $('load').onclick=()=>action(loadLibrary);$('addLink').onclick=()=>action(addLink);$('generate').onclick=()=>action(()=>publish(true,false));$('play').onclick=()=>action(play);
 $('reset').onclick=()=>{if(busy)return;if(!confirm('Spotify abmelden und lokale Einstellungen löschen? Die private Radio-Playlist bleibt in Spotify bestehen.'))return;for(const k of ['token','config','oauth'])delLocal(k);location.reload()};
-buildWeights();render();
-(async()=>{try{await callback();if(token){await access();profile=await api('me');connected=true;render();if(!config.sources.length&&!config.liked&&!config.topTracks){$('sources').open=true;await action(loadLibrary)}}}catch(e){setStatus(e.message,'error',true)}finally{render()}})();
+buildWeights();applyTheme();showPage('radio',false);render();
+(async()=>{try{await callback();if(token){await access();profile=await api('me');connected=true;render();if(!config.sources.length&&!config.liked&&!config.topTracks){showPage('sources',false);openSourcePicker('music')}}}catch(e){setStatus(e.message,'error',true)}finally{render()}})();
 </script>
 </body></html>
